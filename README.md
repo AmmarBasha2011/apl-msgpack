@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة msgpack للغة APL
 
 ترميز MessagePack. كلمات عربية للغة APL تلف حزمة Python الحقيقية `msgpack`.
